@@ -13,7 +13,7 @@ I build projects in **Java, Python, TypeScript, and SQL**.
 <p align="left">
   🔗 LinkedIn: https://www.linkedin.com/in/yassine-aichi
   <br>
-  📧 Email: yassine.aichi11@gmail.com
+  📧 Email: yassine.aichi@outlook.com
 </p>
 
 ---
