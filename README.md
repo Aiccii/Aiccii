@@ -1,6 +1,6 @@
 # Hi, I'm Aichi
 
-I'm a student and developer in Antwerp, Belgium. I like building software and I'm still picking things up across backend, frontend and data. My projects are mostly in Java, Python, TypeScript and SQL.
+I'm a developer based in Antwerp, Belgium. I like building software and I'm still picking things up across backend, frontend and data. My projects are mostly in Java, Python, TypeScript and SQL.
 
 I want to be a full stack and backend engineer, building real-world apps with a team.
 
